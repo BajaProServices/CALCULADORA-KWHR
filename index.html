@@ -21,7 +21,7 @@
 </head>
 <body>
 
-<div class="top-bar">LORETO • LA PAZ • CABO SAN LUCAS • SAN JOSÉ DEL CABO</div>
+<div class="top-bar">BAJA CALIFORNIA SUR • MEXICO </div>
 <div class="hero-container">
     <img src="Hero.png" alt="BAJA PRO-SERVICES" class="hero-image">
 </div>
@@ -87,9 +87,10 @@
         <span class="section-title">Panel a Utilizar</span>
         <select id="potenciaPanel" onchange="recalcular()">
             <option value="480">Panel 480W</option>
-            <option value="550">Panel 550W</option>
+            <option value="540">Panel 540W</option>
+            <option value="555">Panel 555W</option>
             <option value="620">Panel 620W</option>
-            <option value="680" selected>Panel 680W</option>
+            <option value="680">Panel 680W</option>
             <option value="720">Panel 720W</option>
         </select>
 
@@ -164,7 +165,7 @@
 <div id="internal-db">
     <script>
         // CONSTANTE COMERCIAL INMUTABLE
-        const FACTOR_USD_PER_WATT = 0.85;
+        const FACTOR_USD_PER_WATT = 0.95;
 
         // CATALOGO UNIFICADO INTERNO
         const catalogoInterno = [
@@ -197,18 +198,6 @@
             { sku: "PV-IN-5S124K3F4M-SL", marca: "Solis", modelo: "S5 124K 3F 480V CM", categoria: "inversor", potenciaSalidaW: 124000, certificaciones: ["UL", "IEEE"], voltajeRed: "480V", fases: "Trifásico", hibrido: false, seleccionableComoInversor: true },
 
             // ==================================================
-            // SOLIS - INVERSORES HÍBRIDOS
-            // ==================================================
-            { sku: "PV-INH-1P8S5-SL", marca: "Solis", modelo: "S6 8K 1F 220V Híbrido BAT HV", categoria: "inversor", potenciaSalidaW: 8000, certificaciones: ["UL", "IEEE"], voltajeRed: "220V", fases: "Monofásico", hibrido: true, tipoBateria: "Alto voltaje", seleccionableComoInversor: true },
-            { sku: "PV-INH-1P114S5-SL", marca: "Solis", modelo: "S6 11.4K 1F 220V Híbrido BAT HV", categoria: "inversor", potenciaSalidaW: 11400, certificaciones: ["UL", "IEEE"], voltajeRed: "220V", fases: "Monofásico", hibrido: true, tipoBateria: "Alto voltaje", seleccionableComoInversor: true },
-            { sku: "PV-INH-1P8KS6-SL", marca: "Solis", modelo: "S6 8K 1F 220V Híbrido BAT LV", categoria: "inversor", potenciaSalidaW: 8000, certificaciones: ["UL", "IEEE"], voltajeRed: "220V", fases: "Monofásico", hibrido: true, tipoBateria: "Bajo voltaje", seleccionableComoInversor: true },
-            { sku: "PV-INH-1P10KS6-SL", marca: "Solis", modelo: "S6 10K 1F 220V Híbrido BAT LV", categoria: "inversor", potenciaSalidaW: 10000, certificaciones: ["UL", "IEEE"], voltajeRed: "220V", fases: "Monofásico", hibrido: true, tipoBateria: "Bajo voltaje", seleccionableComoInversor: true },
-            { sku: "PV-INH-1P16KS6-SL", marca: "Solis", modelo: "S6 16K 1F 220V Híbrido BAT LV", categoria: "inversor", potenciaSalidaW: 16000, certificaciones: ["UL", "IEEE"], voltajeRed: "220V", fases: "Monofásico", hibrido: true, tipoBateria: "Bajo voltaje", seleccionableComoInversor: true },
-            { sku: "PV-INH-3P30KLV-SL", marca: "Solis", modelo: "S6 30K 3F 220V Híbrido BAT HV", categoria: "inversor", potenciaSalidaW: 30000, certificaciones: ["UL", "IEEE"], voltajeRed: "220V", fases: "Trifásico", hibrido: true, tipoBateria: "Alto voltaje", seleccionableComoInversor: true },
-            { sku: "PV-INH-3P30KHV-SL", marca: "Solis", modelo: "S6 30K 3F 480V Híbrido BAT HV", categoria: "inversor", potenciaSalidaW: 30000, certificaciones: ["UL", "IEEE"], voltajeRed: "480V", fases: "Trifásico", hibrido: true, tipoBateria: "Alto voltaje", seleccionableComoInversor: true },
-            { sku: "PV-INH-3P60KHV-SL", marca: "Solis", modelo: "S6 60K 3F 480V Híbrido BAT HV", categoria: "inversor", potenciaSalidaW: 60000, certificaciones: ["UL", "IEEE"], voltajeRed: "480V", fases: "Trifásico", hibrido: true, tipoBateria: "Alto voltaje", seleccionableComoInversor: true },
-
-            // ==================================================
             // HUAWEI - INVERSORES SUN2000
             // ==================================================
             { sku: "PV-IN-20K3P-HUA", marca: "Huawei", modelo: "SUN2000 20K 3F 220V", categoria: "inversor", potenciaSalidaW: 20000, certificaciones: ["IEEE"], voltajeRed: "220V", fases: "Trifásico", hibrido: false, seleccionableComoInversor: true },
@@ -218,17 +207,6 @@
             { sku: "PV-IN-150K3P-HUA", marca: "Huawei", modelo: "SUN2000 150K 3F 480V", categoria: "inversor", potenciaSalidaW: 150000, certificaciones: ["IEEE"], voltajeRed: "480V", fases: "Trifásico", hibrido: false, seleccionableComoInversor: true },
 
             // ==================================================
-            // HUAWEI - INVERSORES HÍBRIDOS
-            // ==================================================
-            { sku: "PV-INH-2K1P-HUA", marca: "Huawei", modelo: "SUN2000 2K 1F 220V Híbrido", categoria: "inversor", potenciaSalidaW: 2000, certificaciones: ["IEEE"], voltajeRed: "220V", fases: "Monofásico", hibrido: true, seleccionableComoInversor: true },
-            { sku: "PV-INH-3K1P-HUA", marca: "Huawei", modelo: "SUN2000 3K 1F 220V Híbrido", categoria: "inversor", potenciaSalidaW: 3000, certificaciones: ["FIDE", "IEEE"], voltajeRed: "220V", fases: "Monofásico", hibrido: true, seleccionableComoInversor: true },
-            { sku: "PV-INH-4K1P-HUA", marca: "Huawei", modelo: "SUN2000 4K 1F 220V Híbrido", categoria: "inversor", potenciaSalidaW: 4000, certificaciones: ["FIDE", "IEEE"], voltajeRed: "220V", fases: "Monofásico", hibrido: true, seleccionableComoInversor: true },
-            { sku: "PV-INH-5K1P-HUA", marca: "Huawei", modelo: "SUN2000 5K 1F 220V Híbrido", categoria: "inversor", potenciaSalidaW: 5000, certificaciones: ["FIDE", "IEEE"], voltajeRed: "220V", fases: "Monofásico", hibrido: true, seleccionableComoInversor: true },
-            { sku: "PV-INH-6K1P-HUA", marca: "Huawei", modelo: "SUN2000 6K 1F 220V Híbrido", categoria: "inversor", potenciaSalidaW: 6000, certificaciones: ["FIDE", "IEEE"], voltajeRed: "220V", fases: "Monofásico", hibrido: true, seleccionableComoInversor: true },
-            { sku: "PV-INH-8K1P-HUA", marca: "Huawei", modelo: "SUN2000 8K 1F 220V", categoria: "inversor", potenciaSalidaW: 8000, certificaciones: ["FIDE", "IEEE"], voltajeRed: "220V", fases: "Monofásico", hibrido: true, seleccionableComoInversor: true, observacion: "La descripción original no incluye explícitamente la palabra Híbrido" },
-            { sku: "PV-INH-10K1P-HUA", marca: "Huawei", modelo: "SUN2000 10K 1F 220V", categoria: "inversor", potenciaSalidaW: 10000, certificaciones: ["FIDE", "IEEE"], voltajeRed: "220V", fases: "Monofásico", hibrido: true, seleccionableComoInversor: true, observacion: "La descripción original no incluye explícitamente la palabra Híbrido" },
-
-          ];
 
         // GROWATT (GRW y GW se reconocen como alias de marca)
         const catalogoAdicional = [
