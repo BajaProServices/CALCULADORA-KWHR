@@ -1,0 +1,816 @@
+<html.index>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cotizador Solar Premium | BAJA PRO-SERVICES</title>
+    <meta name="theme-color" content="#064e3b">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-title" content="Calculadora Solar">
+    <link rel="icon" type="image/svg+xml" href="./app-icon.svg">
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png">
+    <link rel="manifest" href="./manifest.json">
+    <style>
+:root{color-scheme:light;--aqua-bg:#f3f7f5;--emerald-primary:#31d0a0;--emerald-dark:#092d27;--white:#fff;--text-main:#172522;--promo-orange:#c58b43;--status-compatible:#14886d;--status-pending:#b97922;--status-incompatible:#c54848;--ink-muted:#73817d;--line:#e3ebe7;--surface:#f7faf8;--shadow:0 24px 70px rgba(15,48,40,.12)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{font-family:Inter,"Segoe UI",Tahoma,sans-serif;background:radial-gradient(ellipse at 10% 0%,#dcefe8 0,transparent 36%),linear-gradient(180deg,#f5f8f6 0%,#edf3f0 100%);margin:0;color:var(--text-main);padding:0 0 56px;line-height:1.5;-webkit-font-smoothing:antialiased}.top-bar{background:#092d27;color:#d5eee4;text-align:center;padding:10px 18px;font-size:10px;letter-spacing:2px;font-weight:750;text-transform:uppercase}.hero-container{width:min(1120px,calc(100% - 40px));margin:24px auto 0;overflow:hidden;border-radius:22px 22px 0 0;background:#123c33;box-shadow:var(--shadow)}.hero-image{width:100%;height:auto;max-height:330px;object-fit:cover;display:block;border:0}.promo-banner{width:min(1120px,calc(100% - 40px));margin:0 auto;background:#f7efe2;color:#77501d;text-align:center;padding:13px 18px;font-weight:750;font-size:12px;letter-spacing:.45px;border:1px solid #ebdcc3;border-top:0}.container{max-width:1120px;margin:0 auto;background:var(--white);padding:clamp(24px,5vw,58px);border-radius:0 0 24px 24px;box-shadow:var(--shadow)}header{text-align:left;margin:0 0 30px;border:0;border-bottom:1px solid var(--line);padding:0 0 23px}header h1{color:var(--emerald-dark);margin:0;font-size:clamp(26px,4vw,38px);letter-spacing:-1.3px;font-weight:800}header p{color:#138466!important;font-size:13px;letter-spacing:.2px;margin-top:5px!important}.section-title{font-weight:800;margin:34px 0 14px;display:flex;align-items:center;gap:10px;border:0;padding:0;color:#16453a;text-transform:uppercase;font-size:11px;letter-spacing:1.15px}.section-title:before{content:"";display:block;width:4px;height:20px;border-radius:8px;background:linear-gradient(180deg,#31d0a0,#128064)}input,select{width:100%;padding:14px 15px;margin-bottom:14px;border:1px solid #dce6e1;border-radius:11px;font-size:14px;color:#1c302a;box-sizing:border-box;background-color:#fff;transition:border-color .18s,box-shadow .18s,background .18s}input::placeholder{color:#98a5a0}input:focus,select:focus{outline:0;border-color:#31b892;box-shadow:0 0 0 4px rgba(49,208,160,.14)}select{cursor:pointer}.inputs-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;background:#f5f9f7;padding:18px;border:1px solid var(--line);border-radius:16px}.inputs-grid label{font-size:10px;font-weight:800;color:#537168;display:block;margin-bottom:6px;letter-spacing:.8px}.inputs-grid input{margin:0}.result-box{background:linear-gradient(145deg,#092d27,#104b3c);color:white;padding:clamp(25px,5vw,42px);border-radius:20px;text-align:center;margin:30px 0;border:1px solid rgba(255,255,255,.08);box-shadow:0 18px 40px rgba(9,45,39,.16)}.result-value{font-size:clamp(38px,7vw,58px);letter-spacing:-2px;font-weight:850;color:#50dfae;margin:8px 0}.inv-suggested{color:#b3f5dc;font-size:13px;font-weight:650;margin-top:18px;border-top:1px solid rgba(255,255,255,.16);padding-top:15px}.inv-config-card,.info-box{background:#f8faf9;border:1px solid var(--line);border-radius:15px;padding:18px;margin:10px 0 20px;font-size:13px;line-height:1.6}.info-box strong{color:#16453a}.info-box p{margin:8px 0}.qty-controls{display:flex;align-items:center;gap:11px;margin-top:12px;flex-wrap:wrap}.btn-qty{background:#103f34;color:white;border:0;width:38px;height:38px;border-radius:10px;font-size:20px;font-weight:700;cursor:pointer;padding:0;line-height:38px;text-align:center;transition:background .18s,transform .18s}.btn-qty:hover{background:#1a9b75;transform:translateY(-1px)}.qty-display{font-size:17px;font-weight:800;width:38px;text-align:center}.suggestion-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px;margin-top:15px}.suggestion-card{border:1px solid #dce6e1;border-radius:15px;padding:18px;background:#fff;cursor:pointer;transition:transform .18s,border-color .18s,box-shadow .18s;position:relative}.suggestion-card:hover{border-color:#48c79f;background:#f9fdfa;transform:translateY(-2px);box-shadow:0 10px 25px rgba(15,48,40,.08)}.suggestion-card.selected{border-color:#20af84;background:#f1fbf6;box-shadow:0 0 0 2px rgba(32,175,132,.15)}.suggestion-header{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;font-weight:750;color:#123e33;font-size:12px}.badge{display:inline-block;padding:5px 8px;border-radius:999px;font-size:9px;font-weight:800;color:white;text-transform:uppercase;letter-spacing:.35px;white-space:nowrap}.badge-compatible{background:#14886d}.badge-pending{background:#b97922}.badge-incompatible{background:#c54848}.commercial-box{background:linear-gradient(145deg,#effaf4,#e4f5ec);border:1px solid #c9e8d9;border-radius:17px;padding:24px;text-align:center;margin:22px 0}.commercial-box .price-tag{font-size:clamp(30px,6vw,42px);letter-spacing:-1px;font-weight:850;color:#123e33;margin:7px 0}.disclaimer-text{font-size:11px;color:#765d24;text-align:left;font-weight:650;margin-top:16px;padding:14px 16px;background:#fff9e9;border:1px solid #f2e4b9;border-radius:11px;line-height:1.6}.connection-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.connection-card{background:#f0f7f3;border:1px solid #e2eee7;border-radius:11px;padding:13px;font-size:11px;color:#53645e}.connection-card strong{color:#16453a}.icon-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin:24px 0;text-align:center}.icon-item{padding:17px 9px;background:#f8faf9;border:1px solid var(--line);border-radius:14px}.icon-item img{width:38px;height:38px;object-fit:contain;margin-bottom:8px}.icon-item span{display:block;font-size:9px;font-weight:800;color:#315c50;text-transform:uppercase;letter-spacing:.45px}button.btn-submit{width:100%;background:linear-gradient(100deg,#19a87b,#087356);color:white;padding:18px;border:0;border-radius:13px;font-size:15px;font-weight:800;letter-spacing:.2px;cursor:pointer;transition:transform .18s,box-shadow .18s,filter .18s;box-shadow:0 9px 20px rgba(8,115,86,.2)}button.btn-submit:hover{filter:brightness(1.05);transform:translateY(-2px);box-shadow:0 13px 25px rgba(8,115,86,.25)}button:focus-visible{outline:3px solid #f0b953;outline-offset:3px}#internal-db{display:none}
+@media(max-width:700px){.hero-container,.promo-banner{width:calc(100% - 24px)}.hero-container{margin-top:12px;border-radius:16px 16px 0 0}.container{padding:26px 18px;margin:0 12px;border-radius:0 0 18px 18px}.inputs-grid{grid-template-columns:repeat(2,minmax(0,1fr));padding:13px;gap:9px}.connection-grid{grid-template-columns:1fr}.icon-grid{grid-template-columns:repeat(3,1fr);gap:8px}.icon-item{padding:12px 6px}.suggestion-grid{grid-template-columns:1fr}.section-title{margin-top:29px}.top-bar{font-size:9px;letter-spacing:1px}}
+@media(max-width:390px){.inputs-grid{grid-template-columns:1fr 1fr}.qty-controls{gap:7px}.icon-grid{grid-template-columns:repeat(2,1fr)}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
+.commercial-breakdown{max-width:560px;margin:18px auto;display:grid;grid-template-columns:1fr 1fr 1.15fr;gap:10px;text-align:left}.commercial-line{padding:15px;background:rgba(255,255,255,.82);border:1px solid #d7e9de;border-radius:12px;display:flex;flex-direction:column;gap:7px}.commercial-line span{font-size:11px;font-weight:750;text-transform:uppercase;letter-spacing:.65px;color:#63766e}.commercial-line strong{font-size:clamp(16px,2.6vw,21px);letter-spacing:-.4px;color:#173e33}.commercial-total{background:#103f34;border-color:#103f34}.commercial-total span,.commercial-total strong{color:#fff}.commercial-total strong{font-size:clamp(18px,3vw,24px)}
+@media(max-width:520px){.commercial-breakdown{grid-template-columns:1fr}.commercial-line{flex-direction:row;justify-content:space-between;align-items:center}.commercial-line strong{font-size:18px}}</style>
+</head>
+<body>
+
+<div class="top-bar">LORETO • LA PAZ • CABO SAN LUCAS • SAN JOSÉ DEL CABO</div>
+<div class="hero-container">
+    <img src="Hero.png" alt="BAJA PRO-SERVICES" class="hero-image">
+</div>
+
+<div class="promo-banner">
+    AVISO: COMPRA AHORA Y OBTÉN 10% DE DESCUENTO - VÁLIDO HASTA DICIEMBRE 20, 2026
+</div>
+
+<div class="container">
+    <header>
+        <h1>BAJA PRO-SERVICES</h1>
+        <p style="color:var(--emerald-primary); font-weight:700; margin:0;">Ingeniería Solar y Soluciones Energéticas</p>
+    </header>
+
+    <form id="solarForm" onsubmit="event.preventDefault(); procesarEnvio();">
+        <span class="section-title">Información del Cliente</span>
+        <input type="text" id="nombre" placeholder="Nombre completo" required>
+        <input type="tel" id="telefono" placeholder="WhatsApp del cliente (ej. 6121234567)" required>
+        <input type="text" id="direccion" placeholder="Ubicación (Ej. La Paz, BCS)" required>
+
+        <span class="section-title">SELECCIONA TU TARIFA ELÉCTRICA</span>
+        <label for="tarifaCFE" style="display:block;font-size:12px;font-weight:700;color:var(--emerald-dark);margin:0 0 7px;">Tarifa de tu recibo CFE</label>
+        <select id="tarifaCFE" onchange="recalcular()">
+            <optgroup label="Domésticas">
+                <option value="1" selected>Tarifa 1</option>
+                <option value="1A">Tarifa 1A</option>
+                <option value="1B">Tarifa 1B</option>
+                <option value="1C">Tarifa 1C</option>
+                <option value="1D">Tarifa 1D</option>
+                <option value="1E">Tarifa 1E</option>
+                <option value="1F">Tarifa 1F</option>
+                <option value="DAC">DAC - Doméstica de Alto Consumo</option>
+            </optgroup>
+            <optgroup label="Comerciales y otras">
+                <option value="PDBT">PDBT - Pequeña Demanda Baja Tensión</option>
+            <option value="GDBT">GDBT - Gran Demanda Baja Tensión</option>
+            <option value="GDMTO">GDMTO - Gran Demanda Media Tensión Ordinaria</option>
+            <option value="GDMTH">GDMTH - Gran Demanda Media Tensión Horaria</option>
+            <option value="01">01 / 1F - Residencial Subsidada</option>
+            </optgroup>
+        </select>
+        <div class="info-box" id="tarifaInfo" aria-live="polite"></div>
+        <div class="info-box">
+            <label for="regionDAC"><strong>Región de referencia para DAC</strong></label>
+            <select id="regionDAC" onchange="recalcular()">
+                <option value="central">Central / CDMX · $6.869 MXN/kWh</option>
+                <option value="norte">Norte y Noreste · $6.269 MXN/kWh</option>
+                <option value="bcs" selected>Baja California Sur (verano) · $7.278 MXN/kWh</option>
+            </select>
+            <p id="estimacionDAC" aria-live="polite"></p>
+        </div>
+
+        <span class="section-title">INFRAESTRUCTURA DE CONEXIÓN (HILOS)</span>
+        <div class="info-box">
+            <div class="connection-grid">
+                <div class="connection-card"><strong>Monofásico · 2 hilos</strong><br>Una fase y neutro · 127 V · hasta 5 kW. Adecuado para viviendas estándar.</div>
+                <div class="connection-card"><strong>Bifásico · 3 hilos</strong><br>Dos fases y neutro · 220 V · hasta 25 kW. Útil para varias cargas de alta potencia.</div>
+                <div class="connection-card"><strong>Trifásico · 4 hilos</strong><br>Tres fases y neutro · 220/440 V · más de 25 kW. Usado en comercios, talleres y residencias grandes.</div>
+            </div>
+            <p><strong>El número de hilos no cambia el precio del kWh.</strong> Solo describe la conexión y capacidad eléctrica disponible.</p>
+        </div>
+
+        <span class="section-title">Panel a Utilizar</span>
+        <select id="potenciaPanel" onchange="recalcular()">
+            <option value="480">Panel 480W</option>
+            <option value="550">Panel 550W</option>
+            <option value="620">Panel 620W</option>
+            <option value="680" selected>Panel 680W</option>
+            <option value="720">Panel 720W</option>
+        </select>
+
+        <span class="section-title">Consumo eléctrico</span>
+        <label for="periodoConsumo" style="display:block;font-size:12px;font-weight:700;color:var(--emerald-dark);margin:0 0 7px;">Periodo de consumo en el recibo</label>
+        <select id="periodoConsumo" onchange="cambiarPeriodoConsumo()">
+            <option value="bimestral" selected>Bimestral · 6 recibos al año</option>
+            <option value="mensual">Mensual · 12 recibos al año</option>
+        </select>
+        <input type="hidden" id="periodoConsumoAnterior" value="bimestral">
+        <div id="consumoInputs" class="inputs-grid" aria-live="polite"></div>
+        <div class="result-box">
+            <div style="font-size:12px; letter-spacing:1px; font-weight:bold;">ESTUDIO PRELIMINAR DE GENERACIÓN</div>
+            <div class="result-value"><span id="panelCount">0</span> PANELES</div>
+            <div id="sysInfo" style="color:#a7f3d0; font-size:16px; font-weight:bold;">0 W (0.00 kWp Instalados)</div>
+            <div id="consumoStats" style="font-size:12px; color:#e0f2f1; margin-top:5px;">Consumo Promedio Bimestral: 0 kWh | Diario: 0.00 kWh</div>
+            <div class="inv-suggested" id="inversorSugeridoResumen">Inversor Sugerido: Seleccione una configuración</div>
+        </div>
+
+        <span class="section-title">MOTOR INTELIGENTE DE SUGERENCIAS DE INVERSORES</span>
+        <div id="sugerenciasContainer" class="suggestion-grid">
+            <!-- Alternativas generadas dinámicamente sin restringir marca ni cantidad -->
+        </div>
+
+        <span class="section-title">CONFIGURACIÓN MANUAL DE INVERSORES</span>
+        <div class="inv-config-card">
+            <label style="font-size:12px; font-weight:bold; color:var(--emerald-dark);">Seleccionar Inversor del Catálogo Validado:</label>
+            <select id="selectInversorManual" onchange="actualizarSeleccionManual()">
+                <!-- Opciones cargadas dinámicamente -->
+            </select>
+            <div class="qty-controls">
+                <span style="font-size:13px; font-weight:bold;">Cantidad:</span>
+                <button type="button" class="btn-qty" onclick="cambiarCantidadInversor(-1)">-</button>
+                <span id="invCantidadDisplay" class="qty-display">1</span>
+                <button type="button" class="btn-qty" onclick="cambiarCantidadInversor(1)">+</button>
+                <span id="capacidadCombinadaDisplay" style="margin-left: auto; font-size:13px; font-weight:bold; color:var(--emerald-dark);">Capacidad: 0 kW</span>
+            </div>
+            <div id="estadoCompatibilidadManual" style="margin-top:10px; font-size:12px; font-weight:bold;"></div>
+        </div>
+
+        <span class="section-title">ESTIMACIÓN COMERCIAL PRELIMINAR</span>
+        <div class="commercial-box">
+            <div style="font-size:12px; font-weight:bold; color:var(--emerald-dark); text-transform:uppercase;">Precio de referencia: USD $0.85 / watt instalado</div>
+            <div class="commercial-breakdown">
+                <div class="commercial-line"><span>Subtotal</span><strong id="precioComercialUSD">USD $0.00</strong></div>
+                <div class="commercial-line"><span>IVA (16%)</span><strong id="ivaComercialUSD">USD $0.00</strong></div>
+                <div class="commercial-line commercial-total"><span>Total</span><strong id="totalComercialUSD">USD $0.00</strong></div>
+            </div>
+            <div style="font-size:12px; color:#6b7280;">Cálculo global basado en <span id="wattsTotalesComercial">0</span> W de potencia fotovoltaica.</div>
+        </div>
+        <div class="disclaimer-text">
+            EL RESULTADO ES SOLAMENTE INFORMATIVO, PUEDE VARIAR, SE LE SUGIERE LLAMAR A SU ASESOR DE VENTAS.
+        </div>
+
+        <span class="section-title">Tecnología de Instalación</span>
+        <div class="icon-grid">
+            <div class="icon-item"><img src="ulcert.png" alt="UL Certified"><span>UL CERTIFIED</span></div>
+            <div class="icon-item"><img src="wifi.png" alt="Smart WiFi"><span>SMART WIFI</span></div>
+            <div class="icon-item"><img src="10aosdegarantia.png" alt="10 Años Garantía"><span>10 AÑOS ESTRUCTURA</span></div>
+            <div class="icon-item"><img src="descarga.png" alt="Descarga 100%"><span>DESCARGA 100%</span></div>
+            <div class="icon-item"><img src="110Ah.png" alt="110 Amps"><span>110 Amps</span></div>
+            <div class="icon-item"><img src="compatible-bate.png" alt="Litio Compatible"><span>COMPATIBLE LITIO</span></div>
+            <div class="icon-item"><img src="heavy-duty.png" alt="Heavy Duty"><span>HEAVY DUTY</span></div>
+            <div class="icon-item"><img src="optomizada-energia-solar.png" alt="Optimización"><span>OPTIMIZACION SOLAR</span></div>
+            <div class="icon-item"><img src="6000ciclos.png" alt="6000 Ciclos"><span>6000 CICLOS</span></div>
+        </div>
+
+        <button type="submit" class="btn-submit">SOLICITAR ESTUDIO COMPLETO VÍA WHATSAPP</button>
+    </form>
+</div>
+
+<div id="internal-db">
+    <script>
+        // CONSTANTE COMERCIAL INMUTABLE
+        const FACTOR_USD_PER_WATT = 0.85;
+
+        // CATALOGO UNIFICADO INTERNO
+        const catalogoInterno = [
+            // Productos Base Originales Clasificados (Sin campos price)
+            
+            // ==================================================
+            // SOLIS - INVERSORES S6 / S5
+            // ==================================================
+            { sku: "PV-IN-1S62S-SL", marca: "Solis", modelo: "S6 1K 1F 220V CD", categoria: "inversor", potenciaSalidaW: 1000, certificaciones: ["FIDE", "UL", "IEEE"], voltajeRed: "220V", fases: "Monofásico", hibrido: false, seleccionableComoInversor: true },
+            { sku: "PV-IN-2S6CM-SL", marca: "Solis", modelo: "S6 2K 1F 220V CM", categoria: "inversor", potenciaSalidaW: 2000, certificaciones: ["FIDE", "UL", "IEEE"], voltajeRed: "220V", fases: "Monofásico", hibrido: false, seleccionableComoInversor: true },
+            { sku: "PV-IN-3S6S2CM-SL", marca: "Solis", modelo: "S6-S 3K 1F 110V CM", categoria: "inversor", potenciaSalidaW: 3000, certificaciones: ["FIDE", "UL", "IEEE"], voltajeRed: "110V", fases: "Monofásico", hibrido: false, seleccionableComoInversor: true },
+            { sku: "PV-IN-3S6SCM-SL", marca: "Solis", modelo: "S6-S 3K 1F 220V CM", categoria: "inversor", potenciaSalidaW: 3000, certificaciones: ["FIDE", "UL", "IEEE"], voltajeRed: "220V", fases: "Monofásico", hibrido: false, seleccionableComoInversor: true },
+            { sku: "PV-IN-36S6CM-SL", marca: "Solis", modelo: "S6-S 3.6K 1F 220V CM", categoria: "inversor", potenciaSalidaW: 3600, certificaciones: ["FIDE", "UL", "IEEE"], voltajeRed: "220V", fases: "Monofásico", hibrido: false, seleccionableComoInversor: true },
+            { sku: "PV-IN-4S6CM-SL", marca: "Solis", modelo: "S6-S 4K 1F 220V CM", categoria: "inversor", potenciaSalidaW: 4000, certificaciones: ["FIDE", "UL", "IEEE"], voltajeRed: "220V", fases: "Monofásico", hibrido: false, seleccionableComoInversor: true },
+            { sku: "PV-IN-5S6CM-SL", marca: "Solis", modelo: "S6-S 5K 1F 220V CM", categoria: "inversor", potenciaSalidaW: 5000, certificaciones: ["FIDE", "UL", "IEEE"], voltajeRed: "220V", fases: "Monofásico", hibrido: false, seleccionableComoInversor: true },
+            { sku: "PV-IN-6S6S2CM-SL", marca: "Solis", modelo: "S6-S 6K 1F 220V CM", categoria: "inversor", potenciaSalidaW: 6000, certificaciones: ["FIDE", "UL", "IEEE"], voltajeRed: "220V", fases: "Monofásico", hibrido: false, seleccionableComoInversor: true },
+            { sku: "PV-IN-5S8K1FM-SL", marca: "Solis", modelo: "S5 8K 1F 220V CM", categoria: "inversor", potenciaSalidaW: 8000, certificaciones: ["FIDE", "UL", "IEEE"], voltajeRed: "220V", fases: "Monofásico", hibrido: false, seleccionableComoInversor: true },
+            { sku: "PV-IN-5S10K1FM-SL", marca: "Solis", modelo: "S5 10K 1F 220V CM", categoria: "inversor", potenciaSalidaW: 10000, certificaciones: ["FIDE", "UL", "IEEE"], voltajeRed: "220V", fases: "Monofásico", hibrido: false, seleccionableComoInversor: true },
+            { sku: "PV-IN-3PS5CM-SL", marca: "Solis", modelo: "S5 10K 3F 220V CM", categoria: "inversor", potenciaSalidaW: 10000, certificaciones: ["FIDE", "UL", "IEEE"], voltajeRed: "220V", fases: "Trifásico", hibrido: false, seleccionableComoInversor: true, observacion: "Certificación original recibida como FIDE/UL/IEE" },
+            { sku: "PV-IN-5S15K3FM-SL", marca: "Solis", modelo: "S5 15K 3F 220V CM", categoria: "inversor", potenciaSalidaW: 15000, certificaciones: ["FIDE", "UL", "IEEE"], voltajeRed: "220V", fases: "Trifásico", hibrido: false, seleccionableComoInversor: true },
+            { sku: "PV-IN-5S15KCM-SL", marca: "Solis", modelo: "S5 15K 3F 480V CM", categoria: "inversor", potenciaSalidaW: 15000, certificaciones: ["FIDE", "UL", "IEEE"], voltajeRed: "480V", fases: "Trifásico", hibrido: false, seleccionableComoInversor: true },
+            { sku: "PV-IN-5S20K3FM-SL", marca: "Solis", modelo: "S5 20K 3F 220V CM", categoria: "inversor", potenciaSalidaW: 20000, certificaciones: ["FIDE", "UL", "IEEE"], voltajeRed: "220V", fases: "Trifásico", hibrido: false, seleccionableComoInversor: true },
+            { sku: "PV-IN-20S5CM-SL", marca: "Solis", modelo: "S5 20K 3F 480V CM", categoria: "inversor", potenciaSalidaW: 20000, certificaciones: ["FIDE", "UL", "IEEE"], voltajeRed: "480V", fases: "Trifásico", hibrido: false, seleccionableComoInversor: true },
+            { sku: "PV-IN-5S30K3FM-SL", marca: "Solis", modelo: "S5 30K 3F 220V CM", categoria: "inversor", potenciaSalidaW: 30000, certificaciones: ["FIDE", "UL", "IEEE"], voltajeRed: "220V", fases: "Trifásico", hibrido: false, seleccionableComoInversor: true },
+            { sku: "PV-IN-5S40K3F4M-SL", marca: "Solis", modelo: "S5 40K 3F 480V CM", categoria: "inversor", potenciaSalidaW: 40000, certificaciones: ["UL", "IEEE"], voltajeRed: "480V", fases: "Trifásico", hibrido: false, seleccionableComoInversor: true },
+            { sku: "PV-IN-5S50K3FM-SL", marca: "Solis", modelo: "S5 50K 3F 220V CM", categoria: "inversor", potenciaSalidaW: 50000, certificaciones: ["UL", "IEEE"], voltajeRed: "220V", fases: "Trifásico", hibrido: false, seleccionableComoInversor: true },
+            { sku: "PV-IN-5S60K3FM-SL", marca: "Solis", modelo: "S5 60K 3F 220V CM", categoria: "inversor", potenciaSalidaW: 60000, certificaciones: ["UL", "IEEE"], voltajeRed: "220V", fases: "Trifásico", hibrido: false, seleccionableComoInversor: true },
+            { sku: "PV-IN-5S60K3F4M-SL", marca: "Solis", modelo: "S5 60K 3F 480V CM", categoria: "inversor", potenciaSalidaW: 60000, certificaciones: ["UL", "IEEE"], voltajeRed: "480V", fases: "Trifásico", hibrido: false, seleccionableComoInversor: true },
+            { sku: "PV-IN-100KS5CM-SL", marca: "Solis", modelo: "S5 100K 3F 480V CM", categoria: "inversor", potenciaSalidaW: 100000, certificaciones: ["UL", "IEEE"], voltajeRed: "480V", fases: "Trifásico", hibrido: false, seleccionableComoInversor: true },
+            { sku: "PV-IN-5S124K3F4M-SL", marca: "Solis", modelo: "S5 124K 3F 480V CM", categoria: "inversor", potenciaSalidaW: 124000, certificaciones: ["UL", "IEEE"], voltajeRed: "480V", fases: "Trifásico", hibrido: false, seleccionableComoInversor: true },
+
+            // ==================================================
+            // SOLIS - INVERSORES HÍBRIDOS
+            // ==================================================
+            { sku: "PV-INH-1P8S5-SL", marca: "Solis", modelo: "S6 8K 1F 220V Híbrido BAT HV", categoria: "inversor", potenciaSalidaW: 8000, certificaciones: ["UL", "IEEE"], voltajeRed: "220V", fases: "Monofásico", hibrido: true, tipoBateria: "Alto voltaje", seleccionableComoInversor: true },
+            { sku: "PV-INH-1P114S5-SL", marca: "Solis", modelo: "S6 11.4K 1F 220V Híbrido BAT HV", categoria: "inversor", potenciaSalidaW: 11400, certificaciones: ["UL", "IEEE"], voltajeRed: "220V", fases: "Monofásico", hibrido: true, tipoBateria: "Alto voltaje", seleccionableComoInversor: true },
+            { sku: "PV-INH-1P8KS6-SL", marca: "Solis", modelo: "S6 8K 1F 220V Híbrido BAT LV", categoria: "inversor", potenciaSalidaW: 8000, certificaciones: ["UL", "IEEE"], voltajeRed: "220V", fases: "Monofásico", hibrido: true, tipoBateria: "Bajo voltaje", seleccionableComoInversor: true },
+            { sku: "PV-INH-1P10KS6-SL", marca: "Solis", modelo: "S6 10K 1F 220V Híbrido BAT LV", categoria: "inversor", potenciaSalidaW: 10000, certificaciones: ["UL", "IEEE"], voltajeRed: "220V", fases: "Monofásico", hibrido: true, tipoBateria: "Bajo voltaje", seleccionableComoInversor: true },
+            { sku: "PV-INH-1P16KS6-SL", marca: "Solis", modelo: "S6 16K 1F 220V Híbrido BAT LV", categoria: "inversor", potenciaSalidaW: 16000, certificaciones: ["UL", "IEEE"], voltajeRed: "220V", fases: "Monofásico", hibrido: true, tipoBateria: "Bajo voltaje", seleccionableComoInversor: true },
+            { sku: "PV-INH-3P30KLV-SL", marca: "Solis", modelo: "S6 30K 3F 220V Híbrido BAT HV", categoria: "inversor", potenciaSalidaW: 30000, certificaciones: ["UL", "IEEE"], voltajeRed: "220V", fases: "Trifásico", hibrido: true, tipoBateria: "Alto voltaje", seleccionableComoInversor: true },
+            { sku: "PV-INH-3P30KHV-SL", marca: "Solis", modelo: "S6 30K 3F 480V Híbrido BAT HV", categoria: "inversor", potenciaSalidaW: 30000, certificaciones: ["UL", "IEEE"], voltajeRed: "480V", fases: "Trifásico", hibrido: true, tipoBateria: "Alto voltaje", seleccionableComoInversor: true },
+            { sku: "PV-INH-3P60KHV-SL", marca: "Solis", modelo: "S6 60K 3F 480V Híbrido BAT HV", categoria: "inversor", potenciaSalidaW: 60000, certificaciones: ["UL", "IEEE"], voltajeRed: "480V", fases: "Trifásico", hibrido: true, tipoBateria: "Alto voltaje", seleccionableComoInversor: true },
+
+            // ==================================================
+            // HUAWEI - INVERSORES SUN2000
+            // ==================================================
+            { sku: "PV-IN-20K3P-HUA", marca: "Huawei", modelo: "SUN2000 20K 3F 220V", categoria: "inversor", potenciaSalidaW: 20000, certificaciones: ["IEEE"], voltajeRed: "220V", fases: "Trifásico", hibrido: false, seleccionableComoInversor: true },
+            { sku: "PV-IN-50KLV-HUA", marca: "Huawei", modelo: "SUN2000 50K 3F 220V", categoria: "inversor", potenciaSalidaW: 50000, certificaciones: ["IEEE"], voltajeRed: "220V", fases: "Trifásico", hibrido: false, seleccionableComoInversor: true },
+            { sku: "PV-IN-50K3P-HUA", marca: "Huawei", modelo: "SUN2000 50K 3F 480V", categoria: "inversor", potenciaSalidaW: 50000, certificaciones: ["IEEE"], voltajeRed: "480V", fases: "Trifásico", hibrido: false, seleccionableComoInversor: true },
+            { sku: "PV-IN-80KLV-HUA", marca: "Huawei", modelo: "SUN2000 80K 3F 220V", categoria: "inversor", potenciaSalidaW: 80000, certificaciones: ["IEEE"], voltajeRed: "220V", fases: "Trifásico", hibrido: false, seleccionableComoInversor: true },
+            { sku: "PV-IN-150K3P-HUA", marca: "Huawei", modelo: "SUN2000 150K 3F 480V", categoria: "inversor", potenciaSalidaW: 150000, certificaciones: ["IEEE"], voltajeRed: "480V", fases: "Trifásico", hibrido: false, seleccionableComoInversor: true },
+
+            // ==================================================
+            // HUAWEI - INVERSORES HÍBRIDOS
+            // ==================================================
+            { sku: "PV-INH-2K1P-HUA", marca: "Huawei", modelo: "SUN2000 2K 1F 220V Híbrido", categoria: "inversor", potenciaSalidaW: 2000, certificaciones: ["IEEE"], voltajeRed: "220V", fases: "Monofásico", hibrido: true, seleccionableComoInversor: true },
+            { sku: "PV-INH-3K1P-HUA", marca: "Huawei", modelo: "SUN2000 3K 1F 220V Híbrido", categoria: "inversor", potenciaSalidaW: 3000, certificaciones: ["FIDE", "IEEE"], voltajeRed: "220V", fases: "Monofásico", hibrido: true, seleccionableComoInversor: true },
+            { sku: "PV-INH-4K1P-HUA", marca: "Huawei", modelo: "SUN2000 4K 1F 220V Híbrido", categoria: "inversor", potenciaSalidaW: 4000, certificaciones: ["FIDE", "IEEE"], voltajeRed: "220V", fases: "Monofásico", hibrido: true, seleccionableComoInversor: true },
+            { sku: "PV-INH-5K1P-HUA", marca: "Huawei", modelo: "SUN2000 5K 1F 220V Híbrido", categoria: "inversor", potenciaSalidaW: 5000, certificaciones: ["FIDE", "IEEE"], voltajeRed: "220V", fases: "Monofásico", hibrido: true, seleccionableComoInversor: true },
+            { sku: "PV-INH-6K1P-HUA", marca: "Huawei", modelo: "SUN2000 6K 1F 220V Híbrido", categoria: "inversor", potenciaSalidaW: 6000, certificaciones: ["FIDE", "IEEE"], voltajeRed: "220V", fases: "Monofásico", hibrido: true, seleccionableComoInversor: true },
+            { sku: "PV-INH-8K1P-HUA", marca: "Huawei", modelo: "SUN2000 8K 1F 220V", categoria: "inversor", potenciaSalidaW: 8000, certificaciones: ["FIDE", "IEEE"], voltajeRed: "220V", fases: "Monofásico", hibrido: true, seleccionableComoInversor: true, observacion: "La descripción original no incluye explícitamente la palabra Híbrido" },
+            { sku: "PV-INH-10K1P-HUA", marca: "Huawei", modelo: "SUN2000 10K 1F 220V", categoria: "inversor", potenciaSalidaW: 10000, certificaciones: ["FIDE", "IEEE"], voltajeRed: "220V", fases: "Monofásico", hibrido: true, seleccionableComoInversor: true, observacion: "La descripción original no incluye explícitamente la palabra Híbrido" },
+
+          ];
+
+        // GROWATT (GRW y GW se reconocen como alias de marca)
+        const catalogoAdicional = [
+            { sku: "PV-IN-TL2KX2-GW", marca: "Growatt", modelo: "MIC 2K 1F 220V TL-X2", categoria: "inversor", potenciaSalidaW: 2000, certificaciones: ["FIDE", "UL", "IEEE"], voltajeRed: "220V", fases: "Monofásico", hibrido: false, seleccionableComoInversor: true },
+            { sku: "PV-IN-TL25KX2-GW", marca: "Growatt", modelo: "MIC 2.5K 1F 220V TL-X2", categoria: "inversor", potenciaSalidaW: 2500, certificaciones: ["FIDE", "UL", "IEEE"], voltajeRed: "220V", fases: "Monofásico", hibrido: false, seleccionableComoInversor: true },
+            { sku: "PV-IN-TL3KX2-GW", marca: "Growatt", modelo: "MIC 3K 1F 220V TL-X2", categoria: "inversor", potenciaSalidaW: 3000, certificaciones: ["FIDE", "UL", "IEEE"], voltajeRed: "220V", fases: "Monofásico", hibrido: false, seleccionableComoInversor: true },
+            { sku: "PV-IN-TL33KX2-GW", marca: "Growatt", modelo: "MIC 3.3K 1F 220V TL-X2", categoria: "inversor", potenciaSalidaW: 3300, certificaciones: ["FIDE", "UL", "IEEE"], voltajeRed: "220V", fases: "Monofásico", hibrido: false, seleccionableComoInversor: true },
+            { sku: "PV-IN-TL36KX2-GW", marca: "Growatt", modelo: "MIN 3.6K 1F 220V TL-X2", categoria: "inversor", potenciaSalidaW: 3600, certificaciones: ["FIDE", "UL", "IEEE"], voltajeRed: "220V", fases: "Monofásico", hibrido: false, seleccionableComoInversor: true },
+            { sku: "PV-IN-TL42KX2-GW", marca: "Growatt", modelo: "MIN 4.2K 1F 220V TL-X2", categoria: "inversor", potenciaSalidaW: 4200, certificaciones: ["FIDE", "UL", "IEEE"], voltajeRed: "220V", fases: "Monofásico", hibrido: false, seleccionableComoInversor: true },
+            { sku: "PV-IN-TL5KX2-GW", marca: "Growatt", modelo: "MIN 5K 1F 220V TL-X2", categoria: "inversor", potenciaSalidaW: 5000, certificaciones: ["FIDE", "UL", "IEEE"], voltajeRed: "220V", fases: "Monofásico", hibrido: false, seleccionableComoInversor: true },
+            { sku: "PV-IN-TL6KX2-GW", marca: "Growatt", modelo: "MIN 6K 1F 220V TL-X2", categoria: "inversor", potenciaSalidaW: 6000, certificaciones: ["FIDE", "UL", "IEEE"], voltajeRed: "220V", fases: "Monofásico", hibrido: false, seleccionableComoInversor: true },
+            { sku: "PV-IN-TL8KX2-GW", marca: "Growatt", modelo: "MIN 8K 1F 220V TL-X2", categoria: "inversor", potenciaSalidaW: 8000, certificaciones: ["UL", "IEEE"], voltajeRed: "220V", fases: "Monofásico", hibrido: false, seleccionableComoInversor: true },
+            { sku: "PV-IN-TL10KX2-GW", marca: "Growatt", modelo: "MIN 10K 1F 220V TL-X2", categoria: "inversor", potenciaSalidaW: 10000, certificaciones: ["UL", "IEEE"], voltajeRed: "220V", fases: "Monofásico", hibrido: false, seleccionableComoInversor: true },
+            { sku: "PV-IN-MID15-GW", marca: "Growatt", modelo: "MID 15K 3F 220V TL3-XL2", categoria: "inversor", potenciaSalidaW: 15000, certificaciones: ["UL", "IEEE"], voltajeRed: "220V", fases: "Trifásico", hibrido: false, seleccionableComoInversor: true },
+            { sku: "PV-IN-MID20-GW", marca: "Growatt", modelo: "MID 20K 3F 220V TL3-XL2", categoria: "inversor", potenciaSalidaW: 20000, certificaciones: ["UL", "IEEE"], voltajeRed: "220V", fases: "Trifásico", hibrido: false, seleccionableComoInversor: true },
+            { sku: "PV-IN-MID25-GW", marca: "Growatt", modelo: "MID 25K 3F 220V TL3-XL2", categoria: "inversor", potenciaSalidaW: 25000, certificaciones: ["UL", "IEEE"], voltajeRed: "220V", fases: "Trifásico", hibrido: false, seleccionableComoInversor: true },
+            { sku: "PV-IN-KTL3302-GW", marca: "Growatt", modelo: "MAC 30K 3F 220V KTL3-XL2", categoria: "inversor", potenciaSalidaW: 30000, certificaciones: ["UL", "IEEE"], voltajeRed: "220V", fases: "Trifásico", hibrido: false, seleccionableComoInversor: true },
+            { sku: "PV-IN-KTL3362-GW", marca: "Growatt", modelo: "MAC 36K 3F 220V KTL3-XL2", categoria: "inversor", potenciaSalidaW: 36000, certificaciones: ["UL", "IEEE"], voltajeRed: "220V", fases: "Trifásico", hibrido: false, seleccionableComoInversor: true },
+            { sku: "PV-IN-KT350-GW", marca: "Growatt", modelo: "MAC 50K 3F 480V CM TL3", categoria: "inversor", potenciaSalidaW: 50000, certificaciones: ["UL", "IEEE"], voltajeRed: "480V", fases: "Trifásico", hibrido: false, seleccionableComoInversor: true },
+            { sku: "PV-IN-KTL3-60-GRW", marca: "Growatt", modelo: "MAX 60K 3F 220V KTL3", categoria: "inversor", potenciaSalidaW: 60000, certificaciones: ["UL", "IEEE"], voltajeRed: "220V", fases: "Trifásico", hibrido: false, seleccionableComoInversor: true },
+            { sku: "PV-IN-KTL370-GW", marca: "Growatt", modelo: "MAC 70K 3F 480V KTL3-XL", categoria: "inversor", potenciaSalidaW: 70000, certificaciones: ["UL", "IEEE"], voltajeRed: "480V", fases: "Trifásico", hibrido: false, seleccionableComoInversor: true },
+            { sku: "PV-IN-KTL3-75-GRW", marca: "Growatt", modelo: "MAX 75K 3F 220V KTL3", categoria: "inversor", potenciaSalidaW: 75000, certificaciones: ["UL", "IEEE"], voltajeRed: "220V", fases: "Trifásico", hibrido: false, seleccionableComoInversor: true },
+            { sku: "PV-IN-KTL3-124-GRW", marca: "Growatt", modelo: "MAX 124K 3F 480V KTL3", categoria: "inversor", potenciaSalidaW: 124000, certificaciones: ["UL", "IEEE"], voltajeRed: "480V", fases: "Trifásico", hibrido: false, seleccionableComoInversor: true },
+            { sku: "PV-IN-KTL3-150-GRW", marca: "Growatt", modelo: "MAX 150K 3F 480V KTL3", categoria: "inversor", potenciaSalidaW: 150000, certificaciones: ["UL", "IEEE"], voltajeRed: "480V", fases: "Trifásico", hibrido: false, seleccionableComoInversor: true },
+            { sku: "PV-IN-HYB10-GW", marca: "Growatt", modelo: "SPH 10K 1F 220V Híbrido", categoria: "inversor", potenciaSalidaW: 10000, certificaciones: ["UL", "IEEE"], voltajeRed: "220V", fases: "Monofásico", hibrido: true, seleccionableComoInversor: true }
+        ];
+        // Fusionar catálogo adicional en el catálogo interno
+        catalogoInterno.push(...catalogoAdicional);
+
+        function normalizarMarca(marca) {
+            const nombre = String(marca || "").trim().toLowerCase();
+            return ["grw", "gw", "growatt"].includes(nombre) ? "growatt" : nombre;
+        }
+
+        // FUNCIONES DE BÚSQUEDA Y FILTRADO DEL CATÁLOGO
+        function obtenerInversores() {
+            return catalogoInterno.filter(
+                producto => producto.categoria === "inversor" && producto.seleccionableComoInversor === true
+            );
+        }
+
+        function obtenerInversoresHibridos() {
+            return obtenerInversores().filter(
+                producto => producto.hibrido === true
+            );
+        }
+
+        function obtenerInversoresPorFase(fases) {
+            return obtenerInversores().filter(
+                producto => producto.fases === fases
+            );
+        }
+
+        function sugerirInversores(potenciaRequeridaW, fases) {
+            return obtenerInversores()
+                .filter(producto =>
+                    producto.potenciaSalidaW >= potenciaRequeridaW &&
+                    (!fases || producto.fases === fases)
+                )
+                .sort((a, b) => a.potenciaSalidaW - b.potenciaSalidaW);
+        }
+
+        function buscarProductoPorSKU(sku) {
+            return catalogoInterno.find(
+                producto => producto.sku === sku
+            );
+        }
+
+        function obtenerAccesorios() {
+            return catalogoInterno.filter(
+                producto => producto.categoria === "accesorio"
+            );
+        }
+
+        function obtenerProductosPorMarca(marca) {
+            const marcaNormalizada = normalizarMarca(marca);
+            return catalogoInterno.filter(
+                producto => normalizarMarca(producto.marca) === marcaNormalizada
+            );
+        }
+
+        function obtenerInversoresPorMarca(marca) {
+            return catalogoInterno.filter(
+                producto =>
+                    normalizarMarca(producto.marca) === normalizarMarca(marca) &&
+                    producto.categoria === "inversor" &&
+                    producto.seleccionableComoInversor === true
+            );
+        }
+
+        function obtenerInversoresPorConfiguracion({
+            marca = null,
+            fases = null,
+            voltajeRed = null,
+            hibrido = null
+        } = {}) {
+            return catalogoInterno.filter(producto => {
+                if (producto.categoria !== "inversor") return false;
+                if (!producto.seleccionableComoInversor) return false;
+
+                if (marca && normalizarMarca(producto.marca) !== normalizarMarca(marca)) return false;
+                if (fases && producto.fases !== fases) return false;
+                if (voltajeRed && producto.voltajeRed !== voltajeRed) return false;
+                if (hibrido !== null && producto.hibrido !== hibrido) return false;
+
+                return true;
+            });
+        }
+
+        function resumenCatalogo() {
+            const marcas = [...new Set(catalogoInterno.map(producto => producto.marca))];
+            return marcas.map(marca => {
+                const productos = obtenerProductosPorMarca(marca);
+                return {
+                    marca,
+                    totalProductos: productos.length,
+                    inversores: productos.filter(p => p.categoria === "inversor").length,
+                    hibridos: productos.filter(p => p.hibrido === true).length,
+                    accesorios: productos.filter(p => p.categoria === "accesorio").length
+                };
+            });
+        }
+
+        // Escalones residenciales bimestrales y rangos indicativos proporcionados.
+        // Las cuotas pueden cambiar por mes, localidad y temporada; no son una tarifa oficial en tiempo real.
+        const tarifasResidenciales = {
+            "1":  { basico: 150, intermedio: 130, dacBimestral: 500, temperatura: "Menos de 25°C" },
+            "1A": { basico: 200, intermedio: 100, dacBimestral: 600, temperatura: "25°C o más" },
+            "1B": { basico: 250, intermedio: 200, dacBimestral: 800, temperatura: "28°C o más" },
+            "1C": { basico: 300, intermedio: 600, dacBimestral: 1700, temperatura: "30°C o más" },
+            "1D": { basico: 350, intermedio: 850, dacBimestral: 2000, temperatura: "31°C o más" },
+            "1E": { basico: 600, intermedio: 1400, dacBimestral: 4000, temperatura: "32°C o más" },
+            "1F": { basico: 600, intermedio: 4400, dacBimestral: 5000, temperatura: "33°C o más" }
+        };
+        const preciosResidencialesMXN = {
+            basico: { minimo: 1.13, maximo: 1.15 },
+            intermedio: { minimo: 1.38, maximo: 1.41 },
+            excedente: { minimo: 4.04, maximo: 4.08 },
+            dacCargoFijoMensual: 146.01
+        };
+        const preciosDACMXN = {
+            central: { nombre: "Central / CDMX", porKwh: 6.869 },
+            norte: { nombre: "Norte y Noreste", porKwh: 6.269 },
+            bcs: { nombre: "Baja California Sur (verano)", porKwh: 7.278 }
+        };
+
+        // PARÁMETROS DE TARIFAS CFE PARA EL CÁLCULO FOTOVOLTAICO
+        const cfeTariffs = {
+            "1": { name: "Tarifa 1", his: 5.5, maxKw: 15, derating: 0.85 },
+            "1A": { name: "Tarifa 1A", his: 5.5, maxKw: 15, derating: 0.85 },
+            "1B": { name: "Tarifa 1B", his: 5.5, maxKw: 15, derating: 0.85 },
+            "1C": { name: "Tarifa 1C", his: 5.5, maxKw: 15, derating: 0.85 },
+            "1D": { name: "Tarifa 1D", his: 5.5, maxKw: 15, derating: 0.85 },
+            "1E": { name: "Tarifa 1E", his: 5.5, maxKw: 15, derating: 0.85 },
+            "1F": { name: "Tarifa 1F", his: 5.5, maxKw: 15, derating: 0.85 },
+            "PDBT": { name: "PDBT", his: 5.5, maxKw: 25, derating: 0.85 },
+            "GDBT": { name: "GDBT", his: 5.5, maxKw: 50, derating: 0.85 },
+            "GDMTO": { name: "GDMTO", his: 5.5, maxKw: 500, derating: 0.82 },
+            "GDMTH": { name: "GDMTH", his: 5.5, maxKw: 1000, derating: 0.82 },
+            "DAC": { name: "DAC", his: 5.5, maxKw: 25, derating: 0.88 },
+            "01": { name: "01 / 1F", his: 5.5, maxKw: 15, derating: 0.85 }
+        };
+
+        // ESTADO GLOBAL DE LA CALCULADORA
+        let currentCalculatedKw = 0;
+        let currentCalculatedWatts = 0;
+        let selectedInverterConfig = null;
+        let suggestedOptions = [];
+
+        function formatoMXN(value) {
+            return new Intl.NumberFormat("es-MX", { style: "currency", currency: "MXN", minimumFractionDigits: 2 }).format(value);
+        }
+
+        function actualizarInfoTarifa(tariffKey, consumoBimestralPromedio) {
+            const info = document.getElementById("tarifaInfo");
+            const estimacionDAC = document.getElementById("estimacionDAC");
+            const tarifas = tarifasResidenciales[tariffKey];
+            const region = preciosDACMXN[document.getElementById("regionDAC").value] || preciosDACMXN.bcs;
+            const consumoMensualPromedio = consumoBimestralPromedio / 2;
+
+            if (tariffKey === "DAC") {
+                const estimadoBimestral = (2 * preciosResidencialesMXN.dacCargoFijoMensual) + (consumoBimestralPromedio * region.porKwh);
+                info.innerHTML = `<strong>Tarifa DAC:</strong> sin bloques de consumo. Cargo fijo de ${formatoMXN(preciosResidencialesMXN.dacCargoFijoMensual)} al mes más ${formatoMXN(region.porKwh)} por kWh para ${region.nombre}.`;
+                estimacionDAC.innerHTML = `Estimación orientativa para el consumo bimestral promedio ingresado (${consumoBimestralPromedio.toFixed(0)} kWh): <strong>${formatoMXN(estimadoBimestral)} por bimestre</strong>.`;
+                return;
+            }
+
+            if (!tarifas) {
+                info.innerHTML = "Consulta el recibo CFE para verificar la tarifa y las cuotas vigentes de tu servicio.";
+                estimacionDAC.innerHTML = "";
+                return;
+            }
+
+            const excedenteDesde = tarifas.basico + tarifas.intermedio + 1;
+            const basicoKwh = Math.min(consumoBimestralPromedio, tarifas.basico);
+            const intermedioKwh = Math.min(Math.max(consumoBimestralPromedio - tarifas.basico, 0), tarifas.intermedio);
+            const excedenteKwh = Math.max(consumoBimestralPromedio - tarifas.basico - tarifas.intermedio, 0);
+            const cargosMinimos = basicoKwh * preciosResidencialesMXN.basico.minimo + intermedioKwh * preciosResidencialesMXN.intermedio.minimo + excedenteKwh * preciosResidencialesMXN.excedente.minimo;
+            const cargosMaximos = basicoKwh * preciosResidencialesMXN.basico.maximo + intermedioKwh * preciosResidencialesMXN.intermedio.maximo + excedenteKwh * preciosResidencialesMXN.excedente.maximo;
+            const limiteDACMensual = tarifas.dacBimestral / 2;
+            const estadoDAC = consumoMensualPromedio > limiteDACMensual
+                ? `<p style="color:#b91c1c"><strong>Promedio ingresado por encima del umbral de referencia DAC (${limiteDACMensual} kWh/mes).</strong> La clasificación real depende del promedio móvil de los últimos 12 meses.</p>`
+                : `<p>Umbral DAC de referencia: más de ${tarifas.dacBimestral.toLocaleString("es-MX")} kWh/bimestre (>${limiteDACMensual.toLocaleString("es-MX")} kWh/mes).</p>`;
+
+            info.innerHTML = `<strong>${tariffKey === "1" ? "Tarifa 1" : `Tarifa ${tariffKey}`} · referencia térmica: ${tarifas.temperatura}</strong>
+                <p>Básico: primeros ${tarifas.basico.toLocaleString("es-MX")} kWh/bimestre · intermedio: siguientes ${tarifas.intermedio.toLocaleString("es-MX")} kWh · excedente: desde ${excedenteDesde.toLocaleString("es-MX")} kWh.</p>
+                <p>Rangos de referencia: básico ${formatoMXN(preciosResidencialesMXN.basico.minimo)}–${formatoMXN(preciosResidencialesMXN.basico.maximo)}/kWh; intermedio ${formatoMXN(preciosResidencialesMXN.intermedio.minimo)}–${formatoMXN(preciosResidencialesMXN.intermedio.maximo)}/kWh; excedente ${formatoMXN(preciosResidencialesMXN.excedente.minimo)}–${formatoMXN(preciosResidencialesMXN.excedente.maximo)}/kWh.</p>
+                <p>El bloque intermedio se amplía durante el verano para las tarifas 1C–1F; fuera de temporada sus límites cambian.</p>${estadoDAC}
+                <p>Las tarifas domésticas se asignan por localidad según las temperaturas oficiales de verano. Verifica la clasificación en tu recibo.</p>`;
+            estimacionDAC.innerHTML = `Costo de energía orientativo con los bloques y rangos ingresados: <strong>${formatoMXN(cargosMinimos)}–${formatoMXN(cargosMaximos)} por bimestre</strong> para un promedio de ${consumoBimestralPromedio.toFixed(0)} kWh. No incluye otros conceptos del recibo.`;
+        }
+
+        function formatoPrecioUSD(valor) {
+            return "USD $" + Number(valor).toLocaleString("en-US", {
+                minimumFractionDigits: 2,
+                maximumFractionDigits: 2
+            });
+        }
+        function renderizarEntradasConsumo(valores = []) {
+            const periodo = document.getElementById("periodoConsumo").value;
+            const cantidad = periodo === "mensual" ? 12 : 6;
+            const prefijo = periodo === "mensual" ? "MES" : "BIM";
+            const contenedor = document.getElementById("consumoInputs");
+            contenedor.innerHTML = "";
+
+            for (let i = 0; i < cantidad; i++) {
+                const campo = document.createElement("div");
+                const etiqueta = document.createElement("label");
+                const input = document.createElement("input");
+                const id = "consumoPeriodo" + (i + 1);
+
+                etiqueta.htmlFor = id;
+                etiqueta.textContent = prefijo + " " + (i + 1);
+                input.type = "number";
+                input.min = "0";
+                input.step = "any";
+                input.id = id;
+                input.className = "kwh-in";
+                input.placeholder = "0";
+                input.setAttribute("aria-label", prefijo + " " + (i + 1) + " en kWh");
+                input.value = valores[i] ?? "";
+                input.addEventListener("input", recalcular);
+
+                campo.append(etiqueta, input);
+                contenedor.appendChild(campo);
+            }
+        }
+
+        function cambiarPeriodoConsumo() {
+            const anterior = document.getElementById("periodoConsumoAnterior").value;
+            const nuevo = document.getElementById("periodoConsumo").value;
+            const valoresActuales = [...document.querySelectorAll(".kwh-in")]
+                .map(input => Math.max(0, Number(input.value) || 0));
+            let valoresConvertidos = [];
+
+            if (anterior === "bimestral" && nuevo === "mensual") {
+                valoresConvertidos = valoresActuales.flatMap(kwh => [kwh / 2, kwh / 2]);
+            } else if (anterior === "mensual" && nuevo === "bimestral") {
+                for (let i = 0; i < valoresActuales.length; i += 2) {
+                    valoresConvertidos.push((valoresActuales[i] || 0) + (valoresActuales[i + 1] || 0));
+                }
+            } else {
+                valoresConvertidos = valoresActuales;
+            }
+
+            document.getElementById("periodoConsumoAnterior").value = nuevo;
+            renderizarEntradasConsumo(valoresConvertidos);
+            recalcular();
+        }
+        function initApp() {
+            document.getElementById("periodoConsumoAnterior").value = document.getElementById("periodoConsumo").value;
+            renderizarEntradasConsumo();
+            // Poblar selector manual de inversores desde el catálogo unificado de inversores
+            const select = document.getElementById('selectInversorManual');
+            select.innerHTML = '';
+            
+            const listaInversores = obtenerInversores();
+            listaInversores.forEach(inv => {
+                const capKw = inv.potenciaSalidaW ? (inv.potenciaSalidaW / 1000) : (inv.capacidadKw || 0);
+                const opt = document.createElement('option');
+                opt.value = inv.sku;
+                opt.textContent = `${inv.marca} - ${inv.modelo} (${capKw} kW - ${inv.fases || 'N/D'})`;
+                select.appendChild(opt);
+            });
+            
+            if (listaInversores.length > 0) {
+                select.value = listaInversores[0].sku;
+            }
+            
+            recalcular();
+        }
+
+        function recalcular() {
+            const inputs = document.querySelectorAll('.kwh-in');
+            let totalBimestral = 0;
+            
+            inputs.forEach(i => {
+                const val = parseFloat(i.value);
+                if (!isNaN(val) && val >= 0) {
+                    totalBimestral += val;
+                }
+            });
+
+            const tariffKey = document.getElementById('tarifaCFE').value;
+            const tariff = cfeTariffs[tariffKey] || cfeTariffs["PDBT"];
+
+            const avgBimestral = totalBimestral / 6;
+            const avgDailyKwh = avgBimestral / 60; 
+            const panelW = Number(document.getElementById('potenciaPanel').value) || 680;
+
+            actualizarInfoTarifa(tariffKey, avgBimestral);
+            
+            const numPaneles = Math.ceil(avgDailyKwh / ((panelW / 1000) * tariff.his * tariff.derating)) || 0;
+            currentCalculatedWatts = numPaneles * panelW;
+            currentCalculatedKw = currentCalculatedWatts / 1000;
+
+            // Actualizar interfaz principal
+            document.getElementById('panelCount').innerText = numPaneles;
+            document.getElementById('sysInfo').innerText = `${currentCalculatedWatts.toLocaleString()} W (${currentCalculatedKw.toFixed(2)} kWp Instalados)`;
+            document.getElementById('consumoStats').innerText = `Consumo Promedio Bimestral: ${Math.round(avgBimestral).toLocaleString()} kWh | Diario: ${avgDailyKwh.toFixed(2)} kWh`;
+
+             // Calcular subtotal y desglose de IVA.
+            const subtotalUSDValue = currentCalculatedWatts * FACTOR_USD_PER_WATT;
+            const ivaUSDValue = subtotalUSDValue * 0.16;
+            const totalUSDValue = subtotalUSDValue + ivaUSDValue;
+            document.getElementById('precioComercialUSD').innerText = formatoPrecioUSD(subtotalUSDValue);
+            document.getElementById('ivaComercialUSD').innerText = formatoPrecioUSD(ivaUSDValue);
+            document.getElementById('totalComercialUSD').innerText = formatoPrecioUSD(totalUSDValue);
+            document.getElementById('wattsTotalesComercial').innerText = currentCalculatedWatts.toLocaleString();
+
+            // Sincronizar la primera sugerencia con el selector manual.
+            generarSugerenciasInversor(currentCalculatedKw);
+            if (suggestedOptions.length > 0) {
+                const recomendacion = suggestedOptions[0];
+                document.getElementById('selectInversorManual').value = recomendacion.inverter.sku;
+                document.getElementById('invCantidadDisplay').innerText = recomendacion.quantity;
+                actualizarSeleccionManual();
+            } else {
+                selectedInverterConfig = null;
+                document.getElementById('estadoCompatibilidadManual').innerText = currentCalculatedKw > 0
+                    ? 'Se requiere revisión de un asesor técnico para esta capacidad.'
+                    : 'Ingrese su consumo para calcular una configuración.';
+                document.getElementById('estadoCompatibilidadManual').style.color = 'var(--status-pending)';
+            }
+        }
+
+        function generarSugerenciasInversor(targetKw) {
+            const container = document.getElementById('sugerenciasContainer');
+            container.innerHTML = '';
+            suggestedOptions = [];
+
+            if (targetKw <= 0) { selectedInverterConfig = null;
+                container.innerHTML = '<div style="text-align:center; color:#6b7280; font-size:13px; padding:10px;">Ingrese consumo para generar sugerencias.</div>';
+                document.getElementById('inversorSugeridoResumen').innerText = "Inversor Sugerido: ---";
+                return;
+            }
+
+            const inversoresValidos = obtenerInversores();
+
+            // Búsqueda dinámicamente escalada para sugerir combinaciones de 1, 2, 3 o más inversores de la misma marca según la necesidad
+            const cantidadesSugeridas = [1, 2, 3];
+            
+            // Si la capacidad requerida es muy alta, permitir evaluar cantidades mayores dinámicamente
+            if (targetKw > 40) cantidadesSugeridas.push(4, 5, 6);
+
+            cantidadesSugeridas.forEach(qty => {
+                let bestMatch = null;
+                let minDiff = Infinity;
+
+                inversoresValidos.forEach(inv => {
+                    const capIndividualKw = inv.potenciaSalidaW ? (inv.potenciaSalidaW / 1000) : (inv.capacidadKw || 0);
+                    const totalCap = capIndividualKw * qty;
+                    
+                    const statusParallel = inv.statusParallel || (inv.certificaciones && inv.certificaciones.includes("UL") ? "COMPATIBLE" : "PENDIENTE DE VALIDACIÓN TÉCNICA");
+
+                    if (qty > 1 && statusParallel === "NO COMPATIBLE") return;
+
+                    if (totalCap >= targetKw * 0.85) {
+                        const diff = Math.abs(totalCap - targetKw);
+                        if (diff < minDiff) {
+                            minDiff = diff;
+                            bestMatch = {
+                                inverter: inv,
+                                quantity: qty,
+                                capIndividualKw: capIndividualKw,
+                                totalCapacityKw: totalCap,
+                                optionNum: qty,
+                                status: (qty > 1) ? statusParallel : (statusParallel === "NO COMPATIBLE" ? "NO COMPATIBLE" : "COMPATIBLE")
+                            };
+                        }
+                    }
+                });
+
+                if (bestMatch) {
+                    suggestedOptions.push(bestMatch);
+                }
+            });
+
+            if (suggestedOptions.length === 0) { selectedInverterConfig = null;
+                container.innerHTML = `
+                    <div style="background:#fef2f2; border:1px solid #fca5a5; padding:15px; border-radius:10px; color:#991b1b; text-align:center; font-size:13px; font-weight:bold;">
+                        NO SE ENCONTRÓ UNA CONFIGURACIÓN VALIDADA EN EL CATÁLOGO PARA ESTA CAPACIDAD (${targetKw.toFixed(2)} kW). SE REQUIERE REVISIÓN DE UN ASESOR TÉCNICO.
+                    </div>`;
+                document.getElementById('inversorSugeridoResumen').innerText = "Inversor Sugerido: Requiere Asesor Técnico";
+                return;
+            }
+
+            // Renderizar Sugerencias
+            suggestedOptions.forEach((opt, index) => {
+                const isSelected = (index === 0);
+                if (isSelected) {
+                    selectedInverterConfig = opt;
+                }
+
+                const card = document.createElement('div');
+                card.className = `suggestion-card ${isSelected ? 'selected' : ''}`;
+                card.onclick = () => seleccionarSugerencia(index);
+
+                let badgeClass = "badge-compatible";
+                if (opt.status === "PENDIENTE DE VALIDACIÓN TÉCNICA") badgeClass = "badge-pending";
+                if (opt.status === "NO COMPATIBLE") badgeClass = "badge-incompatible";
+
+                card.innerHTML = `
+                    <div class="suggestion-header">
+                        <span>OPCIÓN ${opt.optionNum}: ${opt.quantity} UNIDAD(ES) DE ${opt.capIndividualKw} kW</span>
+                        <span class="badge ${badgeClass}">${opt.status}</span>
+                    </div>
+                    <div style="font-size:13px; color:#374151; margin-top:5px;">
+                        <strong>${opt.inverter.marca}</strong> - ${opt.inverter.modelo}
+                    </div>
+                    <div style="font-size:12px; color:#6b7280; margin-top:3px;">
+                        Capacidad Combinada: <strong>${opt.totalCapacityKw} kW</strong> | Fases: ${opt.inverter.fases || 'Monofásico'} | Voltaje: ${opt.inverter.voltajeRed || '220V'}
+                    </div>
+                `;
+                container.appendChild(card);
+            });
+
+            actualizarResumenInversor();
+        }
+
+        function seleccionarSugerencia(index) {
+            const cards = document.querySelectorAll('.suggestion-card');
+            cards.forEach((c, i) => {
+                if (i === index) c.classList.add('selected');
+                else c.classList.remove('selected');
+            });
+
+            selectedInverterConfig = suggestedOptions[index];
+            
+            // Sincronizar UI manual
+            document.getElementById('selectInversorManual').value = selectedInverterConfig.inverter.sku;
+            document.getElementById('invCantidadDisplay').innerText = selectedInverterConfig.quantity;
+
+            actualizarResumenInversor();
+        }
+
+        function cambiarCantidadInversor(delta) {
+            let qty = parseInt(document.getElementById('invCantidadDisplay').innerText) + delta;
+            if (qty < 1) qty = 1;
+            // Se elimina la restricción máxima artificial para permitir agregar 1 + 2 + 3... según necesidades
+
+            document.getElementById('invCantidadDisplay').innerText = qty;
+            actualizarSeleccionManual();
+        }
+
+        function actualizarSeleccionManual() {
+            const sku = document.getElementById('selectInversorManual').value;
+            const inv = buscarProductoPorSKU(sku);
+            const qty = parseInt(document.getElementById('invCantidadDisplay').innerText) || 1;
+
+            if (!inv) return;
+
+            const capIndividualKw = inv.potenciaSalidaW ? (inv.potenciaSalidaW / 1000) : (inv.capacidadKw || 0);
+            const statusParallel = inv.statusParallel || (inv.certificaciones && inv.certificaciones.includes("UL") ? "COMPATIBLE" : "PENDIENTE DE VALIDACIÓN TÉCNICA");
+
+            let status = "COMPATIBLE";
+            if (qty > 1) {
+                if (statusParallel === "PENDIENTE DE VALIDACIÓN TÉCNICA") {
+                    status = "PENDIENTE DE VALIDACIÓN TÉCNICA";
+                } else if (statusParallel === "NO COMPATIBLE") {
+                    status = "NO COMPATIBLE";
+                }
+            }
+
+            const totalCapKw = capIndividualKw * qty;
+            selectedInverterConfig = {
+                inverter: inv,
+                quantity: qty,
+                capIndividualKw: capIndividualKw,
+                totalCapacityKw: totalCapKw,
+                status: status
+            };
+
+            document.getElementById('capacidadCombinadaDisplay').innerText = `Capacidad: ${totalCapKw} kW`;
+
+            const statusContainer = document.getElementById('estadoCompatibilidadManual');
+            if (status === "COMPATIBLE") {
+                statusContainer.style.color = "var(--status-compatible)";
+                statusContainer.innerText = "✓ Configuración validada técnicamente compatible.";
+            } else if (status === "PENDIENTE DE VALIDACIÓN TÉCNICA") {
+                statusContainer.style.color = "var(--status-pending)";
+                statusContainer.innerText = "⚠ PENDIENTE DE VALIDACIÓN TÉCNICA: Confirmar compatibilidad de firmware/paralelismo con asesor.";
+            } else {
+                statusContainer.style.color = "var(--status-incompatible)";
+                statusContainer.innerText = "✕ CONFIGURACIÓN NO COMPATIBLE: Combinación en paralelo no permitida.";
+            }
+
+            actualizarResumenInversor();
+        }
+
+        function actualizarResumenInversor() {
+            const cfg = selectedInverterConfig;
+            if (!cfg || !cfg.inverter) return;
+
+            const resText = `${cfg.quantity}x ${cfg.inverter.marca} ${cfg.inverter.modelo} (${cfg.totalCapacityKw} kW Total) - ${cfg.status}`;
+            document.getElementById('inversorSugeridoResumen').innerText = `Inversor Sugerido: ${resText}`;
+        }
+
+        function procesarEnvio() {
+            const n = document.getElementById('nombre').value.trim();
+            const t = document.getElementById('telefono').value.trim();
+            const d = document.getElementById('direccion').value.trim();
+            const tarifa = document.getElementById('tarifaCFE').value;
+            
+            const pc = document.getElementById('panelCount').innerText;
+            const panelW = document.getElementById('potenciaPanel').value;
+            const subtotalUSD = formatoPrecioUSD(currentCalculatedWatts * FACTOR_USD_PER_WATT);
+            const ivaUSD = formatoPrecioUSD(currentCalculatedWatts * FACTOR_USD_PER_WATT * 0.16);
+            const totalUSD = formatoPrecioUSD(currentCalculatedWatts * FACTOR_USD_PER_WATT * 1.16);
+
+            if (!n || !t || !d) {
+                alert("Por favor, ingrese Nombre, WhatsApp y Ubicación del cliente.");
+                return;
+            }
+
+            if (!selectedInverterConfig || selectedInverterConfig.status === "NO COMPATIBLE") {
+                alert("La configuración de inversores seleccionada NO ES COMPATIBLE. Seleccione una alternativa validada antes de enviar.");
+                return;
+            }
+
+            const invCfg = selectedInverterConfig;
+            
+            const report = `*REPORTE BAJA PRO-SERVICES 2.1*%0A%0A` +
+                           `*INFORMACIÓN DEL CLIENTE:*%0A` +
+                           `• *Nombre:* ${n}%0A` +
+                           `• *WhatsApp:* ${t}%0A` +
+                           `• *Ubicación:* ${d}%0A` +
+                           `• *Tarifa CFE:* ${tarifa}%0A%0A` +
+                           `*SISTEMA FOTOVOLTAICO:*%0A` +
+                           `• *Cantidad de Paneles:* ${pc} unidades%0A` +
+                           `• *Potencia Individual:* ${panelW} W%0A` +
+                           `• *Potencia Total:* ${currentCalculatedWatts.toLocaleString()} W (${currentCalculatedKw.toFixed(2)} kWp)%0A%0A` +
+                           `*CONFIGURACIÓN DE INVERSORES:*%0A` +
+                           `• *Marca:* ${invCfg.inverter.marca}%0A` +
+                           `• *Modelo:* ${invCfg.inverter.modelo}%0A` +
+                           `• *Cantidad:* ${invCfg.quantity} unidad(es)%0A` +
+                           `• *Capacidad Individual:* ${invCfg.capIndividualKw} kW%0A` +
+                           `• *Capacidad Combinada:* ${invCfg.totalCapacityKw} kW%0A` +
+                           `• *Estado de Compatibilidad:* ${invCfg.status}%0A%0A` +
+                           `*PRECIO COMERCIAL ESTIMADO:*%0A` +
+                           `• *Precio de Referencia:* USD $0.85 / Watt%0A` +
+                           `• *Subtotal:* ${subtotalUSD}%0A` +
+                           `• *IVA (16%):* ${ivaUSD}%0A` +
+                           `• *Total:* ${totalUSD}%0A%0A` +
+                           `*LEYENDA INFORMATIVA:*%0A` +
+                           `_EL RESULTADO ES SOLAMENTE INFORMATIVO, PUEDE VARIAR, SE LE SUGIERE LLAMAR A SU ASESOR DE VENTAS._`;
+
+            const targetPhone = "526122198325";
+            window.open(`https://wa.me/${targetPhone}?text=${report}`, '_blank');
+        }
+
+        window.onload = initApp;
+    </script>
+</div>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
