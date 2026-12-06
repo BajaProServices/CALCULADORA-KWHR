@@ -16,11 +16,12 @@
 @media(max-width:700px){.hero-container,.promo-banner{width:calc(100% - 24px)}.hero-container{margin-top:12px;border-radius:16px 16px 0 0}.container{padding:26px 18px;margin:0 12px;border-radius:0 0 18px 18px}.inputs-grid{grid-template-columns:repeat(2,minmax(0,1fr));padding:13px;gap:9px}.connection-grid{grid-template-columns:1fr}.icon-grid{grid-template-columns:repeat(3,1fr);gap:8px}.icon-item{padding:12px 6px}.suggestion-grid{grid-template-columns:1fr}.section-title{margin-top:29px}.top-bar{font-size:9px;letter-spacing:1px}}
 @media(max-width:390px){.inputs-grid{grid-template-columns:1fr 1fr}.qty-controls{gap:7px}.icon-grid{grid-template-columns:repeat(2,1fr)}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
-</style>
+.commercial-breakdown{max-width:560px;margin:18px auto;display:grid;grid-template-columns:1fr 1fr 1.15fr;gap:10px;text-align:left}.commercial-line{padding:15px;background:rgba(255,255,255,.82);border:1px solid #d7e9de;border-radius:12px;display:flex;flex-direction:column;gap:7px}.commercial-line span{font-size:11px;font-weight:750;text-transform:uppercase;letter-spacing:.65px;color:#63766e}.commercial-line strong{font-size:clamp(16px,2.6vw,21px);letter-spacing:-.4px;color:#173e33}.commercial-total{background:#103f34;border-color:#103f34}.commercial-total span,.commercial-total strong{color:#fff}.commercial-total strong{font-size:clamp(18px,3vw,24px)}
+@media(max-width:520px){.commercial-breakdown{grid-template-columns:1fr}.commercial-line{flex-direction:row;justify-content:space-between;align-items:center}.commercial-line strong{font-size:18px}}</style>
 </head>
 <body>
 
-<div class="top-bar">BAJA  CALIFORNIA SUR • MEXICO</div>
+<div class="top-bar">BAJA CALIFORNIA SUR • MEXICO</div>
 <div class="hero-container">
     <img src="Hero.png" alt="BAJA PRO-SERVICES" class="hero-image">
 </div>
@@ -86,7 +87,8 @@
         <span class="section-title">Panel a Utilizar</span>
         <select id="potenciaPanel" onchange="recalcular()">
             <option value="480">Panel 480W</option>
-            <option value="550">Panel 550W</option>
+            <option value="520">Panel 520W</option>
+            <option value="555">Panel 555W</option>
             <option value="620">Panel 620W</option>
             <option value="650">Panel 650W</option>
             <option value="680" selected>Panel 680W</option>
@@ -132,11 +134,13 @@
 
         <span class="section-title">ESTIMACIÓN COMERCIAL PRELIMINAR</span>
         <div class="commercial-box">
-            <div style="font-size:12px; font-weight:bold; color:var(--emerald-dark); text-transform:uppercase;">Precio de Referencia: USD $0.85 / Watt Instalado</div>
-            <div class="price-tag" id="precioComercialUSD">USD $0.00</div>
+            <div class="commercial-breakdown">
+                <div class="commercial-line"><span>Subtotal</span><strong id="precioComercialUSD">USD $0.00</strong></div>
+                <div class="commercial-line"><span>IVA (16%)</span><strong id="ivaComercialUSD">USD $0.00</strong></div>
+                <div class="commercial-line commercial-total"><span>Total</span><strong id="totalComercialUSD">USD $0.00</strong></div>
+            </div>
             <div style="font-size:12px; color:#6b7280;">Cálculo global basado en <span id="wattsTotalesComercial">0</span> W de potencia fotovoltaica.</div>
         </div>
-
         <div class="disclaimer-text">
             EL RESULTADO ES SOLAMENTE INFORMATIVO, PUEDE VARIAR, SE LE SUGIERE LLAMAR A SU ASESOR DE VENTAS.
         </div>
@@ -161,7 +165,7 @@
 <div id="internal-db">
     <script>
         // CONSTANTE COMERCIAL INMUTABLE
-        const FACTOR_USD_PER_WATT = 0.85;
+        const FACTOR_USD_PER_WATT = 0.95;
 
         // CATALOGO UNIFICADO INTERNO
         const catalogoInterno = [
@@ -196,14 +200,6 @@
             // ==================================================
             // SOLIS - INVERSORES HÍBRIDOS
             // ==================================================
-            { sku: "PV-INH-1P8S5-SL", marca: "Solis", modelo: "S6 8K 1F 220V Híbrido BAT HV", categoria: "inversor", potenciaSalidaW: 8000, certificaciones: ["UL", "IEEE"], voltajeRed: "220V", fases: "Monofásico", hibrido: true, tipoBateria: "Alto voltaje", seleccionableComoInversor: true },
-            { sku: "PV-INH-1P114S5-SL", marca: "Solis", modelo: "S6 11.4K 1F 220V Híbrido BAT HV", categoria: "inversor", potenciaSalidaW: 11400, certificaciones: ["UL", "IEEE"], voltajeRed: "220V", fases: "Monofásico", hibrido: true, tipoBateria: "Alto voltaje", seleccionableComoInversor: true },
-            { sku: "PV-INH-1P8KS6-SL", marca: "Solis", modelo: "S6 8K 1F 220V Híbrido BAT LV", categoria: "inversor", potenciaSalidaW: 8000, certificaciones: ["UL", "IEEE"], voltajeRed: "220V", fases: "Monofásico", hibrido: true, tipoBateria: "Bajo voltaje", seleccionableComoInversor: true },
-            { sku: "PV-INH-1P10KS6-SL", marca: "Solis", modelo: "S6 10K 1F 220V Híbrido BAT LV", categoria: "inversor", potenciaSalidaW: 10000, certificaciones: ["UL", "IEEE"], voltajeRed: "220V", fases: "Monofásico", hibrido: true, tipoBateria: "Bajo voltaje", seleccionableComoInversor: true },
-            { sku: "PV-INH-1P16KS6-SL", marca: "Solis", modelo: "S6 16K 1F 220V Híbrido BAT LV", categoria: "inversor", potenciaSalidaW: 16000, certificaciones: ["UL", "IEEE"], voltajeRed: "220V", fases: "Monofásico", hibrido: true, tipoBateria: "Bajo voltaje", seleccionableComoInversor: true },
-            { sku: "PV-INH-3P30KLV-SL", marca: "Solis", modelo: "S6 30K 3F 220V Híbrido BAT HV", categoria: "inversor", potenciaSalidaW: 30000, certificaciones: ["UL", "IEEE"], voltajeRed: "220V", fases: "Trifásico", hibrido: true, tipoBateria: "Alto voltaje", seleccionableComoInversor: true },
-            { sku: "PV-INH-3P30KHV-SL", marca: "Solis", modelo: "S6 30K 3F 480V Híbrido BAT HV", categoria: "inversor", potenciaSalidaW: 30000, certificaciones: ["UL", "IEEE"], voltajeRed: "480V", fases: "Trifásico", hibrido: true, tipoBateria: "Alto voltaje", seleccionableComoInversor: true },
-            { sku: "PV-INH-3P60KHV-SL", marca: "Solis", modelo: "S6 60K 3F 480V Híbrido BAT HV", categoria: "inversor", potenciaSalidaW: 60000, certificaciones: ["UL", "IEEE"], voltajeRed: "480V", fases: "Trifásico", hibrido: true, tipoBateria: "Alto voltaje", seleccionableComoInversor: true },
 
             // ==================================================
             // HUAWEI - INVERSORES SUN2000
@@ -217,13 +213,6 @@
             // ==================================================
             // HUAWEI - INVERSORES HÍBRIDOS
             // ==================================================
-            { sku: "PV-INH-2K1P-HUA", marca: "Huawei", modelo: "SUN2000 2K 1F 220V Híbrido", categoria: "inversor", potenciaSalidaW: 2000, certificaciones: ["IEEE"], voltajeRed: "220V", fases: "Monofásico", hibrido: true, seleccionableComoInversor: true },
-            { sku: "PV-INH-3K1P-HUA", marca: "Huawei", modelo: "SUN2000 3K 1F 220V Híbrido", categoria: "inversor", potenciaSalidaW: 3000, certificaciones: ["FIDE", "IEEE"], voltajeRed: "220V", fases: "Monofásico", hibrido: true, seleccionableComoInversor: true },
-            { sku: "PV-INH-4K1P-HUA", marca: "Huawei", modelo: "SUN2000 4K 1F 220V Híbrido", categoria: "inversor", potenciaSalidaW: 4000, certificaciones: ["FIDE", "IEEE"], voltajeRed: "220V", fases: "Monofásico", hibrido: true, seleccionableComoInversor: true },
-            { sku: "PV-INH-5K1P-HUA", marca: "Huawei", modelo: "SUN2000 5K 1F 220V Híbrido", categoria: "inversor", potenciaSalidaW: 5000, certificaciones: ["FIDE", "IEEE"], voltajeRed: "220V", fases: "Monofásico", hibrido: true, seleccionableComoInversor: true },
-            { sku: "PV-INH-6K1P-HUA", marca: "Huawei", modelo: "SUN2000 6K 1F 220V Híbrido", categoria: "inversor", potenciaSalidaW: 6000, certificaciones: ["FIDE", "IEEE"], voltajeRed: "220V", fases: "Monofásico", hibrido: true, seleccionableComoInversor: true },
-            { sku: "PV-INH-8K1P-HUA", marca: "Huawei", modelo: "SUN2000 8K 1F 220V", categoria: "inversor", potenciaSalidaW: 8000, certificaciones: ["FIDE", "IEEE"], voltajeRed: "220V", fases: "Monofásico", hibrido: true, seleccionableComoInversor: true, observacion: "La descripción original no incluye explícitamente la palabra Híbrido" },
-            { sku: "PV-INH-10K1P-HUA", marca: "Huawei", modelo: "SUN2000 10K 1F 220V", categoria: "inversor", potenciaSalidaW: 10000, certificaciones: ["FIDE", "IEEE"], voltajeRed: "220V", fases: "Monofásico", hibrido: true, seleccionableComoInversor: true, observacion: "La descripción original no incluye explícitamente la palabra Híbrido" },
 
           ];
 
@@ -250,10 +239,11 @@
             { sku: "PV-IN-KTL3-75-GRW", marca: "Growatt", modelo: "MAX 75K 3F 220V KTL3", categoria: "inversor", potenciaSalidaW: 75000, certificaciones: ["UL", "IEEE"], voltajeRed: "220V", fases: "Trifásico", hibrido: false, seleccionableComoInversor: true },
             { sku: "PV-IN-KTL3-124-GRW", marca: "Growatt", modelo: "MAX 124K 3F 480V KTL3", categoria: "inversor", potenciaSalidaW: 124000, certificaciones: ["UL", "IEEE"], voltajeRed: "480V", fases: "Trifásico", hibrido: false, seleccionableComoInversor: true },
             { sku: "PV-IN-KTL3-150-GRW", marca: "Growatt", modelo: "MAX 150K 3F 480V KTL3", categoria: "inversor", potenciaSalidaW: 150000, certificaciones: ["UL", "IEEE"], voltajeRed: "480V", fases: "Trifásico", hibrido: false, seleccionableComoInversor: true },
-            { sku: "PV-IN-HYB10-GW", marca: "Growatt", modelo: "SPH 10K 1F 220V Híbrido", categoria: "inversor", potenciaSalidaW: 10000, certificaciones: ["UL", "IEEE"], voltajeRed: "220V", fases: "Monofásico", hibrido: true, seleccionableComoInversor: true }
         ];
         // Fusionar catálogo adicional en el catálogo interno
         catalogoInterno.push(...catalogoAdicional);
+        // Retirar los inversores híbridos del catálogo disponible en la calculadora.
+        catalogoInterno.splice(0, catalogoInterno.length, ...catalogoInterno.filter(producto => producto.hibrido !== true));
 
         function normalizarMarca(marca) {
             const nombre = String(marca || "").trim().toLowerCase();
@@ -263,7 +253,7 @@
         // FUNCIONES DE BÚSQUEDA Y FILTRADO DEL CATÁLOGO
         function obtenerInversores() {
             return catalogoInterno.filter(
-                producto => producto.categoria === "inversor" && producto.seleccionableComoInversor === true
+                producto => producto.categoria === "inversor" && producto.seleccionableComoInversor === true && producto.hibrido !== true
             );
         }
 
@@ -438,6 +428,12 @@
             estimacionDAC.innerHTML = `Costo de energía orientativo con los bloques y rangos ingresados: <strong>${formatoMXN(cargosMinimos)}–${formatoMXN(cargosMaximos)} por bimestre</strong> para un promedio de ${consumoBimestralPromedio.toFixed(0)} kWh. No incluye otros conceptos del recibo.`;
         }
 
+        function formatoPrecioUSD(valor) {
+            return "USD $" + Number(valor).toLocaleString("en-US", {
+                minimumFractionDigits: 2,
+                maximumFractionDigits: 2
+            });
+        }
         function renderizarEntradasConsumo(valores = []) {
             const periodo = document.getElementById("periodoConsumo").value;
             const cantidad = periodo === "mensual" ? 12 : 6;
@@ -541,9 +537,13 @@
             document.getElementById('sysInfo').innerText = `${currentCalculatedWatts.toLocaleString()} W (${currentCalculatedKw.toFixed(2)} kWp Instalados)`;
             document.getElementById('consumoStats').innerText = `Consumo Promedio Bimestral: ${Math.round(avgBimestral).toLocaleString()} kWh | Diario: ${avgDailyKwh.toFixed(2)} kWh`;
 
-            // Calcular Precio Comercial
-            const precioUSD = currentCalculatedWatts * FACTOR_USD_PER_WATT;
-            document.getElementById('precioComercialUSD').innerText = `USD $${precioUSD.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;
+             // Calcular subtotal y desglose de IVA.
+            const subtotalUSDValue = currentCalculatedWatts * FACTOR_USD_PER_WATT;
+            const ivaUSDValue = subtotalUSDValue * 0.16;
+            const totalUSDValue = subtotalUSDValue + ivaUSDValue;
+            document.getElementById('precioComercialUSD').innerText = formatoPrecioUSD(subtotalUSDValue);
+            document.getElementById('ivaComercialUSD').innerText = formatoPrecioUSD(ivaUSDValue);
+            document.getElementById('totalComercialUSD').innerText = formatoPrecioUSD(totalUSDValue);
             document.getElementById('wattsTotalesComercial').innerText = currentCalculatedWatts.toLocaleString();
 
             // Sincronizar la primera sugerencia con el selector manual.
@@ -593,7 +593,7 @@
 
                     if (qty > 1 && statusParallel === "NO COMPATIBLE") return;
 
-                    if (totalCap >= targetKw * 0.85) {
+                    if (totalCap >= targetKw * 0.95) {
                         const diff = Math.abs(totalCap - targetKw);
                         if (diff < minDiff) {
                             minDiff = diff;
@@ -742,7 +742,9 @@
             
             const pc = document.getElementById('panelCount').innerText;
             const panelW = document.getElementById('potenciaPanel').value;
-            const precioUSD = (currentCalculatedWatts * FACTOR_USD_PER_WATT).toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+            const subtotalUSD = formatoPrecioUSD(currentCalculatedWatts * FACTOR_USD_PER_WATT);
+            const ivaUSD = formatoPrecioUSD(currentCalculatedWatts * FACTOR_USD_PER_WATT * 0.16);
+            const totalUSD = formatoPrecioUSD(currentCalculatedWatts * FACTOR_USD_PER_WATT * 1.16);
 
             if (!n || !t || !d) {
                 alert("Por favor, ingrese Nombre, WhatsApp y Ubicación del cliente.");
@@ -774,8 +776,9 @@
                            `• *Capacidad Combinada:* ${invCfg.totalCapacityKw} kW%0A` +
                            `• *Estado de Compatibilidad:* ${invCfg.status}%0A%0A` +
                            `*PRECIO COMERCIAL ESTIMADO:*%0A` +
-                           `• *Precio de Referencia:* USD $0.85 / Watt%0A` +
-                           `• *Total Estimado:* USD $${precioUSD}%0A%0A` +
+                           `• *Subtotal:* ${subtotalUSD}%0A` +
+                           `• *IVA (16%):* ${ivaUSD}%0A` +
+                           `• *Total:* ${totalUSD}%0A%0A` +
                            `*LEYENDA INFORMATIVA:*%0A` +
                            `_EL RESULTADO ES SOLAMENTE INFORMATIVO, PUEDE VARIAR, SE LE SUGIERE LLAMAR A SU ASESOR DE VENTAS._`;
 
@@ -789,6 +792,8 @@
 
 </body>
 </html>
+
+
 
 
 
